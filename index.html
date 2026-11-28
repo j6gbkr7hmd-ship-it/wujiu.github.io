@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Love ♡</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Caveat:wght@500;600&family=DM+Sans&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f8edf0;
+            color: #75565e;
+            font-family: 'DM Sans', sans-serif;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fffaf7;
+            min-height: 100vh;
+            padding: 35px;
+            border: 1px solid #efdce1;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            border-bottom: 1px dashed #e7cbd2;
+        }
+
+        header h2 {
+            font-family: 'Caveat', cursive;
+            font-size: 30px;
+            color: #c58d9a;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #a77b85;
+            margin: 10px;
+            font-size: 12px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            font-weight: 500;
+        }
+
+        .hero h1 span {
+            color: #d59aa9;
+            font-style: italic;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-family: 'Caveat', cursive;
+            font-size: 25px;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 13px 25px;
+            background: #f2dce2;
+            border: 1px solid #e6c4ce;
+            color: #946b76;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #eacbd4;
+        }
+
+        section {
+            padding: 65px 10px;
+            text-align: center;
+            border-top: 1px dashed #e7cbd2;
+        }
+
+        h2.title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            font-family: 'Caveat', cursive;
+            font-size: 21px;
+            margin-bottom: 30px;
+        }
+
+        .memories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .photo {
+            width: 220px;
+            background: white;
+            padding: 10px 10px 20px;
+            box-shadow: 0 5px 15px #d9c3c7;
+            transform: rotate(-3deg);
+        }
+
+        .photo:nth-child(2) {
+            transform: rotate(3deg);
+        }
+
+        .photo img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .photo p {
+            font-family: 'Caveat', cursive;
+            font-size: 22px;
+            margin-top: 12px;
+        }
+
+        .reasons {
+            line-height: 2.5;
+            font-family: 'Caveat', cursive;
+            font-size: 23px;
+        }
+
+        .letter {
+            background: #fff2ed;
+            padding: 35px;
+            font-family: 'Caveat', cursive;
+            font-size: 23px;
+            line-height: 1.8;
+            text-align: left;
+            border: 1px solid #ead8d0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 10px;
+            font-family: 'Caveat', cursive;
+            font-size: 22px;
+        }
+
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            color: #d99aa9;
+            animation: float 5s linear forwards;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            to {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @media(max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 18px; }
+            .hero h1 { font-size: 40px; }
+            nav a { margin: 5px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h2>♡ our little universe ♡</h2>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#memories">MEMORIES</a>
+            <a href="#reasons">REASONS</a>
+            <a href="#letter">LETTER</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <p>to my favorite person</p>
+
+        <h1>
+            You are my <span>favorite</span><br>
+            everything.
+        </h1>
+
+        <p>A little website made with love ♡</p>
+
+        <button onclick="showLove()">
+            Open my heart ♡
+        </button>
+
+        <p id="message"></p>
+    </div>
+
+    <section id="memories">
+
+        <h2 class="title">Our Memories</h2>
+
+        <p class="subtitle">
+            little moments, endless happiness.
+        </p>
+
+        <div class="memories">
+
+            <div class="photo">
+                <img src="photo1.jpg" alt="Our memory">
+                <p>My favorite moment ♡</p>
+            </div>
+
+            <div class="photo">
+                <img src="photo2.jpg" alt="Our memory">
+                <p>With you, always.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="reasons">
+
+        <h2 class="title">Why I Love You</h2>
+
+        <p class="subtitle">
+            a few reasons out of millions.
+        </p>
+
+        <div class="reasons">
+            ♡ Your beautiful smile.<br>
+            ♡ Your lovely personality.<br>
+            ♡ The way you make me happy.<br>
+            ♡ Every little thing about you.<br>
+            ♡ Simply because you are YOU.
+        </div>
+
+    </section>
+
+    <section id="letter">
+
+        <h2 class="title">A Letter For You</h2>
+
+        <p class="subtitle">
+            something from my heart.
+        </p>
+
+        <div class="letter">
+            My dearest love,
+
+            <br><br>
+
+            I wish you could see yourself through my eyes.
+            Maybe then you would understand how special
+            you truly are to me.
+
+            <br><br>
+
+            You make ordinary days feel beautiful.
+            Thank you for existing, for being yourself,
+            and for being a part of my life.
+
+            <br><br>
+
+            No matter how many times I could choose,
+            I would always choose you.
+
+            <br><br>
+
+            Forever yours. ♡
+        </div>
+
+    </section>
+
+    <footer>
+        made with love, just for you ♡
+    </footer>
+
+</div>
+
+<script>
+
+    function showLove() {
+        document.getElementById("message").innerHTML =
+        "You are my favorite notification, my favorite person, and my favorite everything. ♡";
+    }
+
+    function createHeart() {
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+        heart.innerHTML = "♡";
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+
+    setInterval(createHeart, 900);
+
+</script>
+
+</body>
+</html>
